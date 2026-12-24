@@ -1,0 +1,14 @@
+{
+  "name": "FoxDroid OS Simulator",
+  "short_name": "FoxDroid",
+  "description": "Interactive FoxDroid operating system interface preview.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06111d",
+  "theme_color": "#071522",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
